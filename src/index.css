@@ -1,8 +1,8 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 
 :root {
   color-scheme: dark;
-  font-family: Inter, 'Segoe UI', Roboto, sans-serif;
+  font-family: Inter, "Segoe UI", Roboto, sans-serif;
   line-height: 1.5;
   font-weight: 400;
   background-color: #020617;

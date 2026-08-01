@@ -1,8 +1,8 @@
-import type { ReactNode } from 'react'
+import type { ReactNode } from "react";
 
 type ChatLayoutProps = {
-  children: ReactNode
-}
+  children: ReactNode;
+};
 
 export default function ChatLayout({ children }: ChatLayoutProps) {
   return (
@@ -11,5 +11,5 @@ export default function ChatLayout({ children }: ChatLayoutProps) {
         <div className="w-full max-w-3xl">{children}</div>
       </div>
     </main>
-  )
+  );
 }

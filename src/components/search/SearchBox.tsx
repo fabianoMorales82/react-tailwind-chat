@@ -1,15 +1,15 @@
-import SearchTextarea from './SearchTextarea'
-import SearchControls from './SearchControls'
+import SearchTextarea from "./SearchTextarea";
+import SearchControls from "./SearchControls";
 
 type SearchBoxProps = {
-  message: string
-  deepThinking: boolean
-  smartSearch: boolean
-  onMessageChange: (value: string) => void
-  onToggleDeepThinking: () => void
-  onToggleSmartSearch: () => void
-  onSend: () => void
-}
+  message: string;
+  deepThinking: boolean;
+  smartSearch: boolean;
+  onMessageChange: (value: string) => void;
+  onToggleDeepThinking: () => void;
+  onToggleSmartSearch: () => void;
+  onSend: () => void;
+};
 
 export default function SearchBox({
   message,
@@ -32,5 +32,5 @@ export default function SearchBox({
         onSend={onSend}
       />
     </section>
-  )
+  );
 }

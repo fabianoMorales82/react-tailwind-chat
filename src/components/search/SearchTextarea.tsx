@@ -1,9 +1,12 @@
 type SearchTextareaProps = {
-  value: string
-  onChange: (value: string) => void
-}
+  value: string;
+  onChange: (value: string) => void;
+};
 
-export default function SearchTextarea({ value, onChange }: SearchTextareaProps) {
+export default function SearchTextarea({
+  value,
+  onChange,
+}: SearchTextareaProps) {
   return (
     <div className="flex-1">
       <label htmlFor="jarvis-input" className="sr-only">
@@ -18,5 +21,5 @@ export default function SearchTextarea({ value, onChange }: SearchTextareaProps)
         className="min-h-[150px] w-full resize-none bg-transparent text-base leading-7 text-slate-100 outline-none placeholder:text-slate-500"
       />
     </div>
-  )
+  );
 }
